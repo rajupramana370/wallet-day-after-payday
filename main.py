@@ -33,9 +33,9 @@ import os
 import sys
 
 LINE = (
-    "I'm the wallet: fat yesterday on payday, then $612 rent, a $50 "
-    "envelope for my cousin's wedding, and the $14.99 gym app he "
-    "swore he'd cancel in March left me 37 cents and bus-fare optimism."
+    "Yesterday I was fat on payday; today $612 rent, a $50 envelope "
+    "for his cousin's wedding, and the $14.99 gym app he swore he'd "
+    "cancel in March left me 37 cents and bus-fare optimism."
 )
 
 MIN_LENGTH = 1
@@ -43,10 +43,10 @@ MAX_LENGTH = 200
 
 # The judged ingredients, guarded so an edit cannot quietly flatten
 # the line back into a generic "I'm broke".
-VOICE_MARKER = "I'm the wallet"
-GLORY_MARKER = "fat yesterday on payday"
+VOICE_MARKER = "Yesterday I was fat on payday"
+GLORY_MARKER = "today $612 rent"
 RENT_MARKER = "$612 rent"
-ENVELOPE_MARKER = "$50 envelope for my cousin's wedding"
+ENVELOPE_MARKER = "$50 envelope for his cousin's wedding"
 PROMISE_MARKER = "$14.99 gym app he swore he'd cancel in March"
 PAYOFF_MARKER = "37 cents and bus-fare optimism"
 
